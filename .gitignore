@@ -30,3 +30,4 @@ htmlcov/
 Thumbs.db
 
 test_azure.py
+test_azure_free.py
